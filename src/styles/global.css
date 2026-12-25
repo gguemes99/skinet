@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f4f7f2, #0d1f1b);
+  --text: light-dark(#12372f, #e8f0ea);
+  --muted: light-dark(#4d675f, #9db5ac);
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  display: grid;
+  align-items: center;
+}
+
+.header,
+.welcome,
+.footer {
+  padding: 1.5rem var(--gutter);
+}
+
+.logo {
+  color: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.welcome h1 {
+  max-width: 10ch;
+  font-size: clamp(3rem, 11vw, 8rem);
+  line-height: 1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.welcome p {
+  margin-top: 1.5rem;
+  color: var(--muted);
+  font-size: 1.25rem;
+}
+
+.footer {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
