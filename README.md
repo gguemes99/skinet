@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:5173.
+Then open http://localhost:5173/skinet/.
 
 ## Scripts
 
@@ -19,6 +19,12 @@ Then open http://localhost:5173.
 - `npm run typecheck`: type check only
 - `npm run build`: type check and build to `dist/`
 - `npm run preview`: serve the production build
+
+## Deployment
+
+Every push to `main` deploys to https://gguemes99.github.io/skinet/ through
+`.github/workflows/deploy.yml`. This needs **Settings > Pages > Source** set to
+**GitHub Actions**.
 
 ## Structure
 
